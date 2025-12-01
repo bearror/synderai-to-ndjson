@@ -40,6 +40,7 @@ type AnyResource =
     asserter?: { reference: string; display?: string };
     medicationReference?: { reference: string; display?: string };
     patient?: { reference: string; display?: string };
+    specimen?: { reference: string; display?: string };
     subject?: { reference: string; display?: string };
   }
   & (
@@ -85,6 +86,7 @@ const reference_fields = [
   "asserter",
   "medicationReference",
   "patient",
+  "specimen",
   "subject",
 ] as const;
 
