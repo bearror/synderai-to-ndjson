@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "clean": "rm output/*.ndjson",
+    "process": {
+      "command": "deno run --allow-read=input --allow-write=output main.ts",
+      "dependencies": ["clean"]
+    }
+  }
+}
